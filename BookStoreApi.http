@@ -1,0 +1,14 @@
+@BookStoreApi_HostAddress = https://localhost:7298
+
+GET {{BookStoreApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{BookStoreApi_HostAddress}}/api/books
+
+###
+
+GET {{BookStoreApi_HostAddress}}/api/books
+
+###
